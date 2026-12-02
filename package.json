@@ -1,1 +1,1 @@
-{"name":"aws-devops-lab1","version":"1.0.0","private":true,"scripts":{"start":"node app.js","test":"node --check app.js"}}
+{"name":"aws-devops-lab1","version":"1.0.1","private":true,"scripts":{"start":"node app.js","test":"node --check app.js"}}
